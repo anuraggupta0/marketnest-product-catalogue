@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MarketNest — Product Catalogue
 
 A responsive, polished product catalogue for VirtualWorks Task 4.
@@ -23,3 +24,6 @@ Alternatively, run `python -m http.server 8000` from this folder.
 Product photos are loaded from Unsplash image URLs, so an internet connection is required to display them. The product records and prices remain the fictional sample data supplied for the assignment. Image links are used as visual examples, not endorsements or claims of exact product identity.
 
 Checkout is a demo only; no payment processing is connected.
+=======
+# marketnest-product-catalogue
+>>>>>>> 14331628b0d79ef64eeac5d2352b643b292caf0e
