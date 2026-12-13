@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # MarketNest — Product Catalogue
 
 A responsive, polished product catalogue for VirtualWorks Task 4.
@@ -26,4 +26,4 @@ Product photos are loaded from Unsplash image URLs, so an internet connection is
 Checkout is a demo only; no payment processing is connected.
 =======
 # marketnest-product-catalogue
->>>>>>> 14331628b0d79ef64eeac5d2352b643b292caf0e
+
