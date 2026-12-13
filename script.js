@@ -78,34 +78,3 @@ async function init(){
  }catch(error){grid.innerHTML='<div class="loading-state">We could not load the catalogue. Please run this project with a local server.</div>';resultCount.textContent="Catalogue unavailable";console.error(error)}
 }
 init();
-
-
-
-// Light / dark theme toggle with saved preference.
-(() => {
-  const root = document.documentElement;
-  const toggle = document.getElementById("themeToggle");
-  if (!toggle) return;
-
-  const savedTheme = localStorage.getItem("marketnest-theme");
-  const initialTheme = savedTheme === "dark" || savedTheme === "light"
-    ? savedTheme
-    : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-
-  const applyTheme = (theme) => {
-    root.dataset.theme = theme;
-    const isDark = theme === "dark";
-    toggle.innerHTML = isDark
-      ? '<span class="theme-icon" aria-hidden="true">☀</span><span class="theme-label">Light mode</span>'
-      : '<span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span>';
-    toggle.setAttribute("aria-label", isDark ? "Switch to light theme" : "Switch to dark theme");
-    toggle.setAttribute("title", isDark ? "Switch to light theme" : "Switch to dark theme");
-  };
-
-  applyTheme(initialTheme);
-  toggle.addEventListener("click", () => {
-    const nextTheme = root.dataset.theme === "dark" ? "light" : "dark";
-    applyTheme(nextTheme);
-    localStorage.setItem("marketnest-theme", nextTheme);
-  });
-})();
