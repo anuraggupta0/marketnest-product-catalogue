@@ -1,14 +1,98 @@
 [
-  {"id":1,"name":"Ceramic coffee mug","category":"Kitchen","price":349,"rating":4.4,"image":"images/mug.png"},
-  {"id":2,"name":"Steel water bottle (1 L)","category":"Kitchen","price":599,"rating":4.6,"image":"images/bottle.png"},
-  {"id":3,"name":"Spiral notebook (A5)","category":"Stationery","price":129,"rating":4.2,"image":"images/notebook.png"},
-  {"id":4,"name":"Gel pen set (10 colours)","category":"Stationery","price":199,"rating":4.0,"image":"images/pens.png"},
-  {"id":5,"name":"Sticky notes pack","category":"Stationery","price":99,"rating":3.9,"image":"images/notes.png"},
-  {"id":6,"name":"Laptop backpack","category":"Bags","price":1499,"rating":4.5,"image":"images/backpack.png"},
-  {"id":7,"name":"Canvas tote bag","category":"Bags","price":399,"rating":4.1,"image":"images/tote.png"},
-  {"id":8,"name":"Wired headphones","category":"Electronics","price":899,"rating":3.8,"image":"images/headphones.png"},
-  {"id":9,"name":"Phone stand","category":"Electronics","price":249,"rating":4.3,"image":"images/stand.png"},
-  {"id":10,"name":"LED desk lamp","category":"Home","price":1199,"rating":4.7,"image":"images/lamp.png"},
-  {"id":11,"name":"Indoor plant pot","category":"Home","price":299,"rating":4.2,"image":"images/plant.png"},
-  {"id":12,"name":"Cotton T-shirt","category":"Clothing","price":499,"rating":4.0,"image":"images/tshirt.png"}
+  {
+    "id": 1,
+    "name": "Ceramic coffee mug",
+    "category": "Kitchen",
+    "price": 349,
+    "rating": 4.4,
+    "image": "https://www.bigw.com.au/medias/sys_master/images/images/h8b/he2/33703325138974.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Steel water bottle (1 L)",
+    "category": "Kitchen",
+    "price": 599,
+    "rating": 4.6,
+    "image": "https://annamsshop.com/cdn/shop/files/IMG-1894.png?v=1777568127&width=1445"
+  },
+  {
+    "id": 3,
+    "name": "Spiral notebook (A5)",
+    "category": "Stationery",
+    "price": 129,
+    "rating": 4.2,
+    "image": "https://images.pexels.com/photos/27618082/pexels-photo-27618082.jpeg?cs=srgb&dl=pexels-khrystyna-ivanova-1151932823-27618082.jpg&fm=jpg"
+  },
+  {
+    "id": 4,
+    "name": "Gel pen set (10 colours)",
+    "category": "Stationery",
+    "price": 199,
+    "rating": 4,
+    "image": "https://www.kingartco.com/cdn/shop/files/6D123983-519A-40C8-AC45-8208CA1862B4.jpg?v=1765308879&width=800"
+  },
+  {
+    "id": 5,
+    "name": "Sticky notes pack",
+    "category": "Stationery",
+    "price": 99,
+    "rating": 3.9,
+    "image": "https://adhdstore.co.uk/cdn/shop/files/Sticky_Notes_Removable_Reminder_Pads_Neon_Square_01_2.jpg?v=1705638261"
+  },
+  {
+    "id": 6,
+    "name": "Laptop backpack",
+    "category": "Bags",
+    "price": 1499,
+    "rating": 4.5,
+    "image": "https://www.caselogic.com/-/p/GppkqiAUWiRszcicqNMft1XSWxN6WJUEJbWyF8Cbr2I/rs%3Afit/h%3A991/cb%3A1.8/w%3A991/plain/approved/std.lang.all/44/18/814418.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Canvas tote bag",
+    "category": "Bags",
+    "price": 399,
+    "rating": 4.1,
+    "image": "https://totebagmart.com/cdn/shop/files/tg260-merch-canvas-tote-thumbnail_1536x1536.jpg?v=1750777040"
+  },
+  {
+    "id": 8,
+    "name": "Wired headphones",
+    "category": "Electronics",
+    "price": 899,
+    "rating": 3.8,
+    "image": "https://www.tehonline.co.uk/cdn/shop/files/Hama-Shell-Wired-Over-Ear-Headphones-2-Metre-Cable.jpg?v=1738169264&width=416"
+  },
+  {
+    "id": 9,
+    "name": "Phone stand",
+    "category": "Electronics",
+    "price": 249,
+    "rating": 4.3,
+    "image": "https://www.tecnologiamayorista.com/cdn/shop/collections/Soporte_tablet.png?v=1779384273"
+  },
+  {
+    "id": 10,
+    "name": "LED desk lamp",
+    "category": "Home",
+    "price": 1199,
+    "rating": 4.7,
+    "image": "https://wulffsupplies.com/catalog-image/373202-full.jpg?v=0"
+  },
+  {
+    "id": 11,
+    "name": "Indoor plant pot",
+    "category": "Home",
+    "price": 299,
+    "rating": 4.2,
+    "image": "https://delegaterewards.com/assets/gift-plant-CQvBokPw.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Cotton T-shirt",
+    "category": "Clothing",
+    "price": 499,
+    "rating": 4,
+    "image": "https://assets.woolworths.com.au/images/1005/1101324970.jpg?h=600&impolicy=wowsmkqiema&w=600"
+  }
 ]
