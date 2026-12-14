@@ -6,7 +6,7 @@ A responsive, JSON-powered shopping catalogue built for VirtualWorks Web Develop
 
 ## Features
 - 12 fictional products loaded dynamically from `products.json`
-- Local product images stored in the `images/` folder
+- Photographic product images loaded from their source image hosts
 - Live, case-insensitive product-name search
 - Category filtering and sorting by price (low to high, high to low) or rating
 - Combined search, category filter and sorting
@@ -25,6 +25,9 @@ The catalogue loads `products.json` with `fetch()`, so run it through a local se
 
 VS Code Live Server also works.
 
+## Product photo sources
+Product photos are linked from the respective image hosts: [BIG W](https://www.bigw.com.au/), [Annams Shop](https://annamsshop.com/), [Pexels](https://www.pexels.com/), [KINGART](https://www.kingartco.com/), [The ADHD Store](https://adhdstore.co.uk/), [Case Logic](https://www.caselogic.com/), [ToteBagMart](https://totebagmart.com/), [The Electronics Hub](https://www.tehonline.co.uk/), [Tecnologia Mayorista](https://www.tecnologiamayorista.com/), [Wulff Supplies](https://wulffsupplies.com/), [DelegateX Rewards](https://delegaterewards.com/), and [Woolworths](https://www.woolworths.com.au/). Images are used as catalogue visuals; the sample products and prices are fictional.
+
 ## Project structure
 ```
 marketnest-product-catalogue/
@@ -32,8 +35,7 @@ marketnest-product-catalogue/
 ├── style.css
 ├── script.js
 ├── products.json
-└── images/
-    └── 12 local PNG product images
+└── images/ (original supplied placeholder artwork; product cards use photographic image URLs)
 ```
 
 ## Manual test checklist
