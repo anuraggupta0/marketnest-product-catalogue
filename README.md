@@ -6,7 +6,7 @@ A responsive, JSON-powered shopping catalogue built for VirtualWorks Web Develop
 
 ## Features
 - 12 fictional products loaded dynamically from `products.json`
-- Photographic product images loaded from their source image hosts
+- Product images use the 12 image assets supplied in the task ZIP
 - Live, case-insensitive product-name search
 - Category filtering and sorting by price (low to high, high to low) or rating
 - Combined search, category filter and sorting
@@ -25,8 +25,8 @@ The catalogue loads `products.json` with `fetch()`, so run it through a local se
 
 VS Code Live Server also works.
 
-## Product photo sources
-Product photos are linked from the respective image hosts: [BIG W](https://www.bigw.com.au/), [Annams Shop](https://annamsshop.com/), [Pexels](https://www.pexels.com/), [KINGART](https://www.kingartco.com/), [The ADHD Store](https://adhdstore.co.uk/), [Case Logic](https://www.caselogic.com/), [ToteBagMart](https://totebagmart.com/), [The Electronics Hub](https://www.tehonline.co.uk/), [Tecnologia Mayorista](https://www.tecnologiamayorista.com/), [Wulff Supplies](https://wulffsupplies.com/), [DelegateX Rewards](https://delegaterewards.com/), and [Woolworths](https://www.woolworths.com.au/). Images are used as catalogue visuals; the sample products and prices are fictional.
+## Product images
+All product images are provided in the task ZIP and stored locally in the `images/` folder. No external image hosting is required.
 
 ## Project structure
 ```
@@ -35,7 +35,7 @@ marketnest-product-catalogue/
 ├── style.css
 ├── script.js
 ├── products.json
-└── images/ (original supplied placeholder artwork; product cards use photographic image URLs)
+└── images/ (12 product images supplied in the task ZIP)
 ```
 
 ## Manual test checklist
