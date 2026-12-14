@@ -48,7 +48,7 @@ function renderCart(){
  cart.forEach(item=>{
   const p=products.find(product=>product.id===item.id);if(!p)return;
   const line=document.createElement("div");line.className="cart-line";
-  line.innerHTML=`<img src="${escapeHTML(p.image)}" alt=""><div><h4>${escapeHTML(p.name)}</h4><span class="cart-line-price">${money.format(p.price)} each</span><div class="quantity-control"><button type="button" data-qty="${p.id}" data-change="-1" aria-label="Decrease quantity">−</button><span>${item.quantity}</span><button type="button" data-qty="${p.id}" data-change="1" aria-label="Increase quantity">+</button></div></div><button class="remove-item" type="button" data-remove="${p.id}">Remove</button>`;
+  line.innerHTML=`<img src="${escapeHTML(p.image)}" alt="${escapeHTML(p.name)}"><div><h4>${escapeHTML(p.name)}</h4><span class="cart-line-price">${money.format(p.price)} each</span><div class="quantity-control"><button type="button" data-qty="${p.id}" data-change="-1" aria-label="Decrease quantity" ${item.quantity<=1?"disabled":""}>−</button><span>${item.quantity}</span><button type="button" data-qty="${p.id}" data-change="1" aria-label="Increase quantity">+</button></div></div><button class="remove-item" type="button" data-remove="${p.id}">Remove</button>`;
   cartItems.appendChild(line);
  });
 }
